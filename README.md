@@ -1,8 +1,8 @@
 # Stocks Race Bot — Donchian Trend + Dip Scalp
 
-[![Bounty](https://img.shields.io/badge/bounty-stocks--race--24h--20261202--0400-blue)](https://make.fun/c/stocks-race-24h-20261202-0400)
-[![Entries](https://img.shields.io/badge/entries-open-green)](https://make.fun/c/stocks-race-24h-20261202-0400)
-[![Referral](https://img.shields.io/badge/referral-m4psg5rh-orange)](https://make.fun/r/m4psg5rh)
+[![make.fun · stocks-race-24h-20261202-0400](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![rank](https://make.fun/badge/stocks-race-24h-20261202-0400/17T-ProGimank/makefun-stocks-race-24h-20261202/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![reward](https://make.fun/badge/stocks-race-24h-20261202-0400/17T-ProGimank/makefun-stocks-race-24h-20261202/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
 
 A causal trading bot for the [stocks-race-24h-20261202-0400](https://make.fun/c/stocks-race-24h-20261202-0400) bounty ($100): it trades four tokenized US stocks (NVDAX, QQQX, SPYX, TSLAX) on 1-minute on-chain bars with $1,000 of paper money, long only, no leverage.
 
